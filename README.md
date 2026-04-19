@@ -1,3 +1,5 @@
+## 🚀 Projeto de Portfólio para Área de Dados e Bancária
+
 # 📊 Análise Financeira – Banco Projeto
 
 ## 📌 Visão Geral
